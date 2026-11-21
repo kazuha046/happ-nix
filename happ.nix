@@ -36,7 +36,7 @@ let
 in
 pkgs.stdenv.mkDerivation rec {
   pname = "happ";
-  version = "4.3.0";
+  version = "4.8.3";
 
   src = pkgs.fetchurl {
     url = "https://github.com/Happ-proxy/happ-desktop/releases/download/${version}/Happ.linux.x64.deb";
