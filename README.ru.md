@@ -29,7 +29,7 @@ Flake в себя включает:
 >
 > Вы можете попробовать этот flake до его установки!
 > ```bash
-> nix run github:NonExistPlayer/happ.nix
+> nix run github:kazuha046/happ-nix
 > ```
 
 Добавляйте в ваш flake конфигурации новый `input`:
@@ -38,7 +38,7 @@ Flake в себя включает:
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     happ = {
-      url = "github:NonExistPlayer/happ.nix";
+      url = "github:kazuha046/happ-nix";
       inputs.nixpkgs.follows = "nixpkgs"; # необязательно
     };
   };
