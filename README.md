@@ -28,7 +28,7 @@ Flake includes:
 >
 > You can try this flake before installing it!
 > ```bash
-> nix run github:NonExistPlayer/happ.nix
+> nix run github:kazuha046/happ-nix
 > ```
 
 Add in your flake configuration a new input:
@@ -37,7 +37,7 @@ Add in your flake configuration a new input:
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     happ = {
-      url = "github:NonExistPlayer/happ.nix";
+      url = "github:kazuha046/happ-nix";
       inputs.nixpkgs.follows = "nixpkgs"; # optional
     };
   };
